@@ -1,0 +1,2774 @@
+{
+  "axios": [
+    {
+      "purl": "pkg:npm/%40algolia/abtesting@1.16.1",
+      "repo": "github.com/algolia/algoliasearch-client-javascript",
+      "score": 5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40algolia/autocomplete-core@1.17.7",
+      "repo": "github.com/algolia/autocomplete",
+      "score": 6.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40algolia/autocomplete-plugin-algolia-insights@1.17.7",
+      "repo": "github.com/algolia/autocomplete",
+      "score": 6.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40algolia/autocomplete-preset-algolia@1.17.7",
+      "repo": "github.com/algolia/autocomplete",
+      "score": 6.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40algolia/autocomplete-shared@1.17.7",
+      "repo": "github.com/algolia/autocomplete",
+      "score": 6.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40algolia/client-abtesting@5.50.1",
+      "repo": "github.com/algolia/algoliasearch-client-javascript",
+      "score": 5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40algolia/client-analytics@5.50.1",
+      "repo": "github.com/algolia/algoliasearch-client-javascript",
+      "score": 5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40algolia/client-common@5.50.1",
+      "repo": "github.com/algolia/algoliasearch-client-javascript",
+      "score": 5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40algolia/client-insights@5.50.1",
+      "repo": "github.com/algolia/algoliasearch-client-javascript",
+      "score": 5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40algolia/client-personalization@5.50.1",
+      "repo": "github.com/algolia/algoliasearch-client-javascript",
+      "score": 5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40algolia/client-query-suggestions@5.50.1",
+      "repo": "github.com/algolia/algoliasearch-client-javascript",
+      "score": 5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40algolia/client-search@5.50.1",
+      "repo": "github.com/algolia/algoliasearch-client-javascript",
+      "score": 5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40algolia/ingestion@1.50.1",
+      "repo": "github.com/algolia/algoliasearch-client-javascript",
+      "score": 5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40algolia/monitoring@1.50.1",
+      "repo": "github.com/algolia/algoliasearch-client-javascript",
+      "score": 5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40algolia/recommend@5.50.1",
+      "repo": "github.com/algolia/algoliasearch-client-javascript",
+      "score": 5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40algolia/requester-browser-xhr@5.50.1",
+      "repo": "github.com/algolia/algoliasearch-client-javascript",
+      "score": 5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40algolia/requester-fetch@5.50.1",
+      "repo": "github.com/algolia/algoliasearch-client-javascript",
+      "score": 5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40algolia/requester-node-http@5.50.1",
+      "repo": "github.com/algolia/algoliasearch-client-javascript",
+      "score": 5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40axios/cjs-module-tests@1.0.0",
+      "repo": null,
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40axios/cjs-smoke-tests@1.0.0",
+      "repo": null,
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40axios/esm-module-tests@1.0.0",
+      "repo": null,
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40axios/esm-smoke-tests@1.0.0",
+      "repo": null,
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40babel/helper-string-parser@7.29.7",
+      "repo": "github.com/babel/babel",
+      "score": 6.9,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40babel/helper-validator-identifier@7.29.7",
+      "repo": "github.com/babel/babel",
+      "score": 6.9,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40babel/parser@7.29.9",
+      "repo": "github.com/babel/babel",
+      "score": 6.9,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40babel/types@7.29.8",
+      "repo": "github.com/babel/babel",
+      "score": 6.9,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40docsearch/css@3.8.2",
+      "repo": "github.com/algolia/docsearch",
+      "score": 5.7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40docsearch/js@3.8.2",
+      "repo": "github.com/algolia/docsearch",
+      "score": 5.7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40docsearch/react@3.8.2",
+      "repo": "github.com/algolia/docsearch",
+      "score": 5.7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/aix-ppc64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/android-arm64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/android-arm@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/android-x64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/darwin-arm64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/darwin-x64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/freebsd-arm64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/freebsd-x64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/linux-arm64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/linux-arm@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/linux-ia32@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/linux-loong64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/linux-mips64el@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/linux-ppc64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/linux-riscv64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/linux-s390x@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/linux-x64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/netbsd-arm64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/netbsd-x64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/openbsd-arm64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/openbsd-x64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/openharmony-arm64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/sunos-x64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/win32-arm64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/win32-ia32@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40esbuild/win32-x64@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40iconify-json/simple-icons@1.2.76",
+      "repo": null,
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40iconify/types@2.0.0",
+      "repo": "github.com/iconify/iconify",
+      "score": 3.6,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40jridgewell/sourcemap-codec@1.6.0",
+      "repo": "github.com/jridgewell/sourcemaps",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-android-arm-eabi@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-android-arm64@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-darwin-arm64@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-darwin-x64@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-freebsd-arm64@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-freebsd-x64@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm-gnueabihf@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm-musleabihf@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm64-gnu@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-linux-arm64-musl@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-linux-loong64-gnu@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-linux-loong64-musl@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-linux-ppc64-gnu@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-linux-ppc64-musl@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-linux-riscv64-gnu@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-linux-riscv64-musl@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-linux-s390x-gnu@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-linux-x64-gnu@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-linux-x64-musl@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-openbsd-x64@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-openharmony-arm64@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-win32-arm64-msvc@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-win32-ia32-msvc@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-win32-x64-gnu@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40rollup/rollup-win32-x64-msvc@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40shikijs/core@2.5.0",
+      "repo": "github.com/shikijs/shiki",
+      "score": 5.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40shikijs/engine-javascript@2.5.0",
+      "repo": "github.com/shikijs/shiki",
+      "score": 5.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40shikijs/engine-oniguruma@2.5.0",
+      "repo": "github.com/shikijs/shiki",
+      "score": 5.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40shikijs/langs@2.5.0",
+      "repo": "github.com/shikijs/shiki",
+      "score": 5.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40shikijs/themes@2.5.0",
+      "repo": "github.com/shikijs/shiki",
+      "score": 5.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40shikijs/transformers@2.5.0",
+      "repo": "github.com/shikijs/shiki",
+      "score": 5.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40shikijs/types@2.5.0",
+      "repo": "github.com/shikijs/shiki",
+      "score": 5.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40shikijs/vscode-textmate@10.0.2",
+      "repo": "github.com/shikijs/vscode-textmate",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40splidejs/splide@4.1.4",
+      "repo": "github.com/splidejs/splide",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40std/assert@1.0.19?repository_url=https%3A%2F%2Fjsr.io",
+      "repo": null,
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40std/internal@1.0.12?repository_url=https%3A%2F%2Fjsr.io",
+      "repo": null,
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40types/estree@1.0.8",
+      "repo": "github.com/definitelytyped/definitelytyped",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40types/hast@3.0.4",
+      "repo": "github.com/definitelytyped/definitelytyped",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40types/linkify-it@5.0.0",
+      "repo": "github.com/definitelytyped/definitelytyped",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40types/markdown-it@14.1.2",
+      "repo": "github.com/definitelytyped/definitelytyped",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40types/mdast@4.0.4",
+      "repo": "github.com/definitelytyped/definitelytyped",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40types/mdurl@2.0.0",
+      "repo": "github.com/definitelytyped/definitelytyped",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40types/unist@3.0.3",
+      "repo": "github.com/definitelytyped/definitelytyped",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40types/web-bluetooth@0.0.21",
+      "repo": "github.com/definitelytyped/definitelytyped",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40ungap/structured-clone@1.3.0",
+      "repo": "github.com/ungap/structured-clone",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40vitejs/plugin-vue@5.2.4",
+      "repo": "github.com/vitejs/vite-plugin-vue",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40vue/compiler-core@3.5.43",
+      "repo": "github.com/vuejs/core",
+      "score": 6.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40vue/compiler-dom@3.5.43",
+      "repo": "github.com/vuejs/core",
+      "score": 6.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40vue/compiler-sfc@3.5.43",
+      "repo": "github.com/vuejs/core",
+      "score": 6.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40vue/compiler-ssr@3.5.43",
+      "repo": "github.com/vuejs/core",
+      "score": 6.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40vue/devtools-api@7.7.9",
+      "repo": "github.com/vuejs/devtools",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40vue/devtools-kit@7.7.9",
+      "repo": "github.com/vuejs/devtools",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40vue/devtools-shared@7.7.9",
+      "repo": "github.com/vuejs/devtools",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40vue/reactivity@3.5.43",
+      "repo": "github.com/vuejs/core",
+      "score": 6.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40vue/runtime-core@3.5.43",
+      "repo": "github.com/vuejs/core",
+      "score": 6.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40vue/runtime-dom@3.5.43",
+      "repo": "github.com/vuejs/core",
+      "score": 6.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40vue/server-renderer@3.5.43",
+      "repo": "github.com/vuejs/core",
+      "score": 6.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40vue/shared@3.5.43",
+      "repo": "github.com/vuejs/core",
+      "score": 6.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40vueuse/core@12.8.2",
+      "repo": "github.com/vueuse/vueuse",
+      "score": 7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40vueuse/integrations@12.8.2",
+      "repo": "github.com/vueuse/vueuse",
+      "score": 7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40vueuse/metadata@12.8.2",
+      "repo": "github.com/vueuse/vueuse",
+      "score": 7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/%40vueuse/shared@12.8.2",
+      "repo": "github.com/vueuse/vueuse",
+      "score": 7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/agent-base@6.0.2",
+      "repo": "github.com/tootallnate/node-agent-base",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/algoliasearch@5.50.1",
+      "repo": "github.com/algolia/algoliasearch-client-javascript",
+      "score": 5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/asynckit@0.4.0",
+      "repo": "github.com/alexindigo/asynckit",
+      "score": 2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/axios@1.0.0",
+      "repo": "github.com/axios/axios",
+      "score": 7.4,
+      "vulns": [
+        {
+          "id": "GHSA-35jp-ww65-95wh",
+          "fix": true
+        },
+        {
+          "id": "GHSA-3g43-6gmg-66jw",
+          "fix": true
+        },
+        {
+          "id": "GHSA-3p68-rc4w-qgx5",
+          "fix": true
+        },
+        {
+          "id": "GHSA-3w6x-2g7m-8v23",
+          "fix": true
+        },
+        {
+          "id": "GHSA-42h9-826w-cgv3",
+          "fix": true
+        },
+        {
+          "id": "GHSA-43fc-jf86-j433",
+          "fix": true
+        },
+        {
+          "id": "GHSA-445q-vr5w-6q77",
+          "fix": true
+        },
+        {
+          "id": "GHSA-4hjh-wcwx-xvwj",
+          "fix": true
+        },
+        {
+          "id": "GHSA-5c9x-8gcm-mpgx",
+          "fix": true
+        },
+        {
+          "id": "GHSA-62hf-57xw-28j9",
+          "fix": true
+        },
+        {
+          "id": "GHSA-6chq-wfr3-2hj9",
+          "fix": true
+        },
+        {
+          "id": "GHSA-7q8q-rj6j-mhjq",
+          "fix": true
+        },
+        {
+          "id": "GHSA-898c-q2cr-xwhg",
+          "fix": true
+        },
+        {
+          "id": "GHSA-9fr6-4gfg-395g",
+          "fix": true
+        },
+        {
+          "id": "GHSA-fvcv-3m26-pcqx",
+          "fix": true
+        },
+        {
+          "id": "GHSA-hfxv-24rg-xrqf",
+          "fix": true
+        },
+        {
+          "id": "GHSA-j5f8-grm9-p9fc",
+          "fix": true
+        },
+        {
+          "id": "GHSA-j8rh-479h-cp32",
+          "fix": true
+        },
+        {
+          "id": "GHSA-jr5f-v2jv-69x6",
+          "fix": true
+        },
+        {
+          "id": "GHSA-m7pr-hjqh-92cm",
+          "fix": true
+        },
+        {
+          "id": "GHSA-mmx7-hfxf-jppx",
+          "fix": true
+        },
+        {
+          "id": "GHSA-p92q-9vqr-4j8v",
+          "fix": true
+        },
+        {
+          "id": "GHSA-pf86-5x62-jrwf",
+          "fix": true
+        },
+        {
+          "id": "GHSA-pmv8-rq9r-6j72",
+          "fix": true
+        },
+        {
+          "id": "GHSA-pmwg-cvhr-8vh7",
+          "fix": true
+        },
+        {
+          "id": "GHSA-q8qp-cvcw-x6jj",
+          "fix": true
+        },
+        {
+          "id": "GHSA-vf2m-468p-8v99",
+          "fix": true
+        },
+        {
+          "id": "GHSA-w9j2-pvgh-6h63",
+          "fix": true
+        },
+        {
+          "id": "GHSA-wf5p-g6vw-rhxx",
+          "fix": true
+        },
+        {
+          "id": "GHSA-xhjh-pmcv-23jw",
+          "fix": true
+        },
+        {
+          "id": "GHSA-xx6v-rp6x-q39c",
+          "fix": true
+        }
+      ]
+    },
+    {
+      "purl": "pkg:npm/axios@1.20.0",
+      "repo": "github.com/axios/axios",
+      "score": 7.4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/axios@1.22.0",
+      "repo": "github.com/axios/axios",
+      "score": 7.4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/birpc@2.9.0",
+      "repo": "github.com/antfu-collective/birpc",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/call-bind-apply-helpers@1.0.2",
+      "repo": "github.com/ljharb/call-bind-apply-helpers",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/ccount@2.0.1",
+      "repo": "github.com/wooorm/ccount",
+      "score": 2.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/character-entities-html4@2.1.0",
+      "repo": "github.com/wooorm/character-entities-html4",
+      "score": 2.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/character-entities-legacy@3.0.0",
+      "repo": "github.com/wooorm/character-entities-legacy",
+      "score": 2.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/combined-stream@1.0.8",
+      "repo": "github.com/felixge/node-combined-stream",
+      "score": 2.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/comma-separated-tokens@2.0.3",
+      "repo": "github.com/wooorm/comma-separated-tokens",
+      "score": 2.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/copy-anything@4.0.5",
+      "repo": "github.com/mesqueeb/copy-anything",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/csstype@3.2.3",
+      "repo": "github.com/frenic/csstype",
+      "score": 3.9,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/debug@4.4.3",
+      "repo": "github.com/debug-js/debug",
+      "score": 2.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/delayed-stream@1.0.0",
+      "repo": "github.com/felixge/node-delayed-stream",
+      "score": 2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/dequal@2.0.3",
+      "repo": "github.com/lukeed/dequal",
+      "score": 3,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/devlop@1.1.0",
+      "repo": "github.com/wooorm/devlop",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/dunder-proto@1.0.1",
+      "repo": "github.com/es-shims/dunder-proto",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/emoji-regex-xs@1.0.0",
+      "repo": "github.com/slevithan/emoji-regex-xs",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/entities@7.0.1",
+      "repo": "github.com/fb55/entities",
+      "score": 7.3,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/es-define-property@1.0.1",
+      "repo": "github.com/ljharb/es-define-property",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/es-errors@1.3.0",
+      "repo": "github.com/ljharb/es-errors",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/es-object-atoms@1.1.1",
+      "repo": "github.com/ljharb/es-object-atoms",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/es-object-atoms@1.1.2",
+      "repo": "github.com/ljharb/es-object-atoms",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/es-set-tostringtag@2.1.0",
+      "repo": "github.com/es-shims/es-set-tostringtag",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/esbuild@0.25.12",
+      "repo": "github.com/evanw/esbuild",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/estree-walker@2.0.2",
+      "repo": "github.com/rich-harris/estree-walker",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/focus-trap@7.8.0",
+      "repo": "github.com/focus-trap/focus-trap",
+      "score": 5.6,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/follow-redirects@1.16.2",
+      "repo": "github.com/follow-redirects/follow-redirects",
+      "score": 5.7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/follow-redirects@1.16.3",
+      "repo": "github.com/follow-redirects/follow-redirects",
+      "score": 5.7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/form-data@4.0.6",
+      "repo": "github.com/form-data/form-data",
+      "score": 4.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/form-data@4.0.7",
+      "repo": "github.com/form-data/form-data",
+      "score": 4.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/fsevents@2.3.3",
+      "repo": "github.com/fsevents/fsevents",
+      "score": 3.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/function-bind@1.1.2",
+      "repo": "github.com/raynos/function-bind",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/get-intrinsic@1.3.0",
+      "repo": "github.com/ljharb/get-intrinsic",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/get-proto@1.0.1",
+      "repo": "github.com/ljharb/get-proto",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/gopd@1.2.0",
+      "repo": "github.com/ljharb/gopd",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/has-symbols@1.1.0",
+      "repo": "github.com/inspect-js/has-symbols",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/has-tostringtag@1.0.2",
+      "repo": "github.com/inspect-js/has-tostringtag",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/hasown@2.0.4",
+      "repo": "github.com/inspect-js/hasown",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/hast-util-to-html@9.0.5",
+      "repo": "github.com/syntax-tree/hast-util-to-html",
+      "score": 4.4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/hast-util-whitespace@3.0.0",
+      "repo": "github.com/syntax-tree/hast-util-whitespace",
+      "score": 3.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/hookable@5.5.3",
+      "repo": "github.com/unjs/hookable",
+      "score": 4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/html-void-elements@3.0.0",
+      "repo": "github.com/wooorm/html-void-elements",
+      "score": 2.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/https-proxy-agent@5.0.1",
+      "repo": "github.com/tootallnate/node-https-proxy-agent",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/is-what@5.5.0",
+      "repo": "github.com/mesqueeb/is-what",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/magic-string@0.30.21",
+      "repo": "github.com/rich-harris/magic-string",
+      "score": 5.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/mark.js@8.11.1",
+      "repo": "github.com/julmot/mark.js",
+      "score": 2.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/math-intrinsics@1.1.0",
+      "repo": "github.com/es-shims/math-intrinsics",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/mdast-util-to-hast@13.2.1",
+      "repo": "github.com/syntax-tree/mdast-util-to-hast",
+      "score": 4.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/micromark-util-character@2.1.1",
+      "repo": "github.com/micromark/micromark",
+      "score": 4.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/micromark-util-encode@2.0.1",
+      "repo": "github.com/micromark/micromark",
+      "score": 4.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/micromark-util-sanitize-uri@2.0.1",
+      "repo": "github.com/micromark/micromark",
+      "score": 4.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/micromark-util-symbol@2.0.1",
+      "repo": "github.com/micromark/micromark",
+      "score": 4.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/micromark-util-types@2.0.2",
+      "repo": "github.com/micromark/micromark",
+      "score": 4.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/mime-db@1.52.0",
+      "repo": "github.com/jshttp/mime-db",
+      "score": 6.6,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/mime-types@2.1.35",
+      "repo": "github.com/jshttp/mime-types",
+      "score": 6.9,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/minisearch@7.2.0",
+      "repo": "github.com/lucaong/minisearch",
+      "score": 4.3,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/mitt@3.0.1",
+      "repo": "github.com/developit/mitt",
+      "score": 3.4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/ms@2.1.3",
+      "repo": "github.com/vercel/ms",
+      "score": 5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/nanoid@3.3.19",
+      "repo": "github.com/ai/nanoid",
+      "score": 6.4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/oniguruma-to-es@3.1.1",
+      "repo": "github.com/slevithan/oniguruma-to-es",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/perfect-debounce@1.0.0",
+      "repo": "github.com/unjs/perfect-debounce",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/picocolors@1.1.1",
+      "repo": "github.com/alexeyraspopov/picocolors",
+      "score": 3.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/postcss@8.5.29",
+      "repo": "github.com/postcss/postcss",
+      "score": 7.6,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/preact@10.29.1",
+      "repo": "github.com/preactjs/preact",
+      "score": 5.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/property-information@7.1.0",
+      "repo": "github.com/wooorm/property-information",
+      "score": 2.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/proxy-from-env@2.1.0",
+      "repo": "github.com/rob--w/proxy-from-env",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/regex-recursion@6.0.2",
+      "repo": "github.com/slevithan/regex-recursion",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/regex-utilities@2.3.0",
+      "repo": "github.com/slevithan/regex-utilities",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/regex@6.1.0",
+      "repo": "github.com/slevithan/regex",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/rfdc@1.4.1",
+      "repo": "github.com/davidmarkclements/rfdc",
+      "score": 3.3,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/rollup@4.60.1",
+      "repo": "github.com/rollup/rollup",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/search-insights@2.17.3",
+      "repo": "github.com/algolia/search-insights.js",
+      "score": 3.9,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/shiki@2.5.0",
+      "repo": "github.com/shikijs/shiki",
+      "score": 5.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/source-map-js@1.2.2",
+      "repo": "github.com/7rulnik/source-map-js",
+      "score": 4.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/space-separated-tokens@2.0.2",
+      "repo": "github.com/wooorm/space-separated-tokens",
+      "score": 2.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/speakingurl@14.0.1",
+      "repo": "github.com/pid/speakingurl",
+      "score": 2.3,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/stringify-entities@4.0.4",
+      "repo": "github.com/wooorm/stringify-entities",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/superjson@2.2.6",
+      "repo": "github.com/blitz-js/superjson",
+      "score": 5.7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/tabbable@6.4.0",
+      "repo": "github.com/focus-trap/tabbable",
+      "score": 5.6,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/trim-lines@3.0.1",
+      "repo": "github.com/wooorm/trim-lines",
+      "score": 2.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/typescript@5.9.3",
+      "repo": "github.com/microsoft/typescript",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/unist-util-is@6.0.1",
+      "repo": "github.com/syntax-tree/unist-util-is",
+      "score": 3.4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/unist-util-position@5.0.0",
+      "repo": "github.com/syntax-tree/unist-util-position",
+      "score": 3.6,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/unist-util-stringify-position@4.0.0",
+      "repo": "github.com/syntax-tree/unist-util-stringify-position",
+      "score": 3.4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/unist-util-visit-parents@6.0.2",
+      "repo": "github.com/syntax-tree/unist-util-visit-parents",
+      "score": 4.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/unist-util-visit@5.1.0",
+      "repo": "github.com/syntax-tree/unist-util-visit",
+      "score": 4.3,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/vfile-message@4.0.3",
+      "repo": "github.com/vfile/vfile-message",
+      "score": 4.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/vfile@6.0.3",
+      "repo": "github.com/vfile/vfile",
+      "score": 3.4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/vite@5.4.21",
+      "repo": "github.com/vitejs/vite",
+      "score": 6.8,
+      "vulns": [
+        {
+          "id": "GHSA-4w7w-66w2-5vf9",
+          "fix": true
+        },
+        {
+          "id": "GHSA-587h-7wmj-h5pm",
+          "fix": true
+        },
+        {
+          "id": "GHSA-698v-4r3x-3vcv",
+          "fix": true
+        },
+        {
+          "id": "GHSA-9jrq-w75r-8gcw",
+          "fix": true
+        },
+        {
+          "id": "GHSA-fx2h-pf6j-xcff",
+          "fix": true
+        },
+        {
+          "id": "GHSA-p4f5-76q4-ffq7",
+          "fix": true
+        },
+        {
+          "id": "GHSA-r825-w8mm-5pxw",
+          "fix": true
+        },
+        {
+          "id": "GHSA-rq7h-c2jc-7f22",
+          "fix": true
+        },
+        {
+          "id": "GHSA-v6wh-96g9-6wx3",
+          "fix": true
+        }
+      ]
+    },
+    {
+      "purl": "pkg:npm/vitepress@1.6.4",
+      "repo": "github.com/vuejs/vitepress",
+      "score": 4.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/vue@3.5.43",
+      "repo": "github.com/vuejs/core",
+      "score": 6.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:npm/zwitch@2.0.4",
+      "repo": "github.com/wooorm/zwitch",
+      "score": 2.9,
+      "vulns": []
+    }
+  ],
+  "flask": [
+    {
+      "purl": "pkg:pypi/alabaster@1.0.0",
+      "repo": "github.com/sphinx-doc/alabaster",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/amqp@5.1.1",
+      "repo": "github.com/celery/py-amqp",
+      "score": 5.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/anyio@4.14.2",
+      "repo": "github.com/agronholm/anyio",
+      "score": 5.4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/asgiref@3.12.1",
+      "repo": "github.com/django/asgiref",
+      "score": 4.4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/ast-serialize@0.6.0",
+      "repo": "github.com/mypyc/ast_serialize",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/async-timeout@4.0.2",
+      "repo": "github.com/aio-libs/async-timeout",
+      "score": 3.6,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/babel@2.18.0",
+      "repo": "github.com/python-babel/babel",
+      "score": 7.9,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/billiard@3.6.4.0",
+      "repo": "github.com/celery/billiard",
+      "score": 6.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/blinker@1.6.2",
+      "repo": "github.com/pallets-eco/blinker",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/blinker@1.9.0",
+      "repo": "github.com/pallets-eco/blinker",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/cachetools@7.1.6",
+      "repo": "github.com/tkem/cachetools",
+      "score": 6.6,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/celery@5.2.7",
+      "repo": "github.com/celery/celery",
+      "score": 7.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/certifi@2026.7.22",
+      "repo": "github.com/certifi/python-certifi",
+      "score": 6.7,
+      "vulns": [
+        {
+          "id": "GHSA-6q48-6c7w-9gw2",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4320",
+          "fix": true
+        }
+      ]
+    },
+    {
+      "purl": "pkg:pypi/cffi@2.1.0",
+      "repo": "github.com/python-cffi/cffi",
+      "score": 5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/cfgv@3.5.0",
+      "repo": "github.com/asottile/cfgv",
+      "score": 4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/charset-normalizer@3.4.9",
+      "repo": "github.com/jawah/charset_normalizer",
+      "score": 9,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/click-didyoumean@0.3.0",
+      "repo": null,
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/click-plugins@1.1.1",
+      "repo": "github.com/click-contrib/click-plugins",
+      "score": 2.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/click-repl@0.2.0",
+      "repo": "github.com/untitaker/click-repl",
+      "score": 4.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/click@8.1.3",
+      "repo": "github.com/pallets/click",
+      "score": 7.3,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/click@8.4.2",
+      "repo": "github.com/pallets/click",
+      "score": 7.3,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/colorama@0.4.6",
+      "repo": "github.com/tartley/colorama",
+      "score": 4.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/cryptography@49.0.0",
+      "repo": "github.com/pyca/cryptography",
+      "score": 8.5,
+      "vulns": [
+        {
+          "id": "GHSA-g6cj-pr64-35w5",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-3552",
+          "fix": true
+        }
+      ]
+    },
+    {
+      "purl": "pkg:pypi/distlib@0.4.3",
+      "repo": "github.com/pypa/distlib",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/docutils@0.21.2",
+      "repo": null,
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/filelock@3.32.2",
+      "repo": "github.com/tox-dev/py-filelock",
+      "score": 8.1,
+      "vulns": [
+        {
+          "id": "GHSA-22wc-j8c9-7gxg",
+          "fix": true
+        },
+        {
+          "id": "GHSA-386w-3w6q-9c53",
+          "fix": true
+        },
+        {
+          "id": "GHSA-567q-5qvw-pf92",
+          "fix": true
+        },
+        {
+          "id": "GHSA-57mc-wxv7-332q",
+          "fix": true
+        },
+        {
+          "id": "GHSA-5qxg-3g64-7g62",
+          "fix": true
+        },
+        {
+          "id": "GHSA-6627-m3xw-93mp",
+          "fix": true
+        },
+        {
+          "id": "GHSA-69hj-f68j-2879",
+          "fix": true
+        },
+        {
+          "id": "GHSA-6hxh-7x44-pwfg",
+          "fix": true
+        },
+        {
+          "id": "GHSA-6w8w-m5rc-xhvp",
+          "fix": true
+        },
+        {
+          "id": "GHSA-7mx6-8qvh-pvc4",
+          "fix": true
+        },
+        {
+          "id": "GHSA-8f2v-28m2-26xx",
+          "fix": true
+        },
+        {
+          "id": "GHSA-8gxc-gmm5-cjc4",
+          "fix": true
+        },
+        {
+          "id": "GHSA-8mx5-7m5m-r77g",
+          "fix": true
+        },
+        {
+          "id": "GHSA-9c4x-gm8v-wgc4",
+          "fix": true
+        },
+        {
+          "id": "GHSA-9vhv-jxww-xfm5",
+          "fix": true
+        },
+        {
+          "id": "GHSA-c7vg-7rqj-fjhq",
+          "fix": true
+        },
+        {
+          "id": "GHSA-cwqr-hh33-gh44",
+          "fix": true
+        },
+        {
+          "id": "GHSA-cx2x-xp53-fq3w",
+          "fix": true
+        },
+        {
+          "id": "GHSA-f37p-fqrx-f498",
+          "fix": true
+        },
+        {
+          "id": "GHSA-f65c-c2qh-wf3m",
+          "fix": true
+        },
+        {
+          "id": "GHSA-fff3-xpx8-wvvv",
+          "fix": true
+        },
+        {
+          "id": "GHSA-fmp2-7mgr-gp5h",
+          "fix": true
+        },
+        {
+          "id": "GHSA-fq56-3cx3-fjxp",
+          "fix": true
+        },
+        {
+          "id": "GHSA-gqj6-5294-r46r",
+          "fix": true
+        },
+        {
+          "id": "GHSA-h4mc-mqxc-5vrm",
+          "fix": true
+        },
+        {
+          "id": "GHSA-hjx8-83j4-9x3q",
+          "fix": true
+        },
+        {
+          "id": "GHSA-j77v-qg7h-37qr",
+          "fix": true
+        },
+        {
+          "id": "GHSA-j8f7-rjxc-mr56",
+          "fix": true
+        },
+        {
+          "id": "GHSA-jcqr-c9r9-vgjh",
+          "fix": true
+        },
+        {
+          "id": "GHSA-jw9g-h6rh-jp8v",
+          "fix": true
+        },
+        {
+          "id": "GHSA-m462-7rxw-wvpg",
+          "fix": true
+        },
+        {
+          "id": "GHSA-q5j8-xrw5-8mhf",
+          "fix": true
+        },
+        {
+          "id": "GHSA-qg3h-xpfc-449f",
+          "fix": true
+        },
+        {
+          "id": "GHSA-qhq2-c99f-cqjv",
+          "fix": true
+        },
+        {
+          "id": "GHSA-rfpc-qcw5-3pc4",
+          "fix": true
+        },
+        {
+          "id": "GHSA-v4x8-3wr5-3wq8",
+          "fix": true
+        },
+        {
+          "id": "GHSA-v72p-9mx4-gh3c",
+          "fix": true
+        },
+        {
+          "id": "GHSA-vggp-mrgc-7g8j",
+          "fix": true
+        },
+        {
+          "id": "GHSA-x3f4-g3q6-f985",
+          "fix": true
+        }
+      ]
+    },
+    {
+      "purl": "pkg:pypi/flask@2.3.2",
+      "repo": "github.com/pallets/flask",
+      "score": 7.1,
+      "vulns": [
+        {
+          "id": "GHSA-68rp-wp8r-4726",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-2151",
+          "fix": true
+        }
+      ]
+    },
+    {
+      "purl": "pkg:pypi/flask@3.2.0.dev0",
+      "repo": null,
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/gha-update@0.2.0",
+      "repo": "github.com/davidism/gha-update",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/h11@0.16.0",
+      "repo": "github.com/python-hyper/h11",
+      "score": 4.4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/httpcore@1.0.9",
+      "repo": "github.com/encode/httpcore",
+      "score": 4.7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/httpx@0.28.1",
+      "repo": "github.com/encode/httpx",
+      "score": 5.7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/identify@2.6.19",
+      "repo": "github.com/pre-commit/identify",
+      "score": 5.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/idna@3.18",
+      "repo": "github.com/kjd/idna",
+      "score": 8.7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/imagesize@2.0.0",
+      "repo": "github.com/shibukawa/imagesize_py",
+      "score": 3,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/iniconfig@2.3.0",
+      "repo": "github.com/pytest-dev/iniconfig",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/itsdangerous@2.1.2",
+      "repo": "github.com/pallets/itsdangerous",
+      "score": 5.4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/itsdangerous@2.2.0",
+      "repo": "github.com/pallets/itsdangerous",
+      "score": 5.4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/jinja2@3.1.2",
+      "repo": "github.com/pallets/jinja",
+      "score": 5.9,
+      "vulns": [
+        {
+          "id": "GHSA-cpwx-vrp4-4pq7",
+          "fix": true
+        },
+        {
+          "id": "GHSA-gmj6-6f8f-6699",
+          "fix": true
+        },
+        {
+          "id": "GHSA-h5c8-rqwp-cp95",
+          "fix": true
+        },
+        {
+          "id": "GHSA-h75v-3vvj-5mfj",
+          "fix": true
+        },
+        {
+          "id": "GHSA-q2x7-8rv6-6q7h",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-1471",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-1472",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-1473",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-1474",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-1475",
+          "fix": true
+        }
+      ]
+    },
+    {
+      "purl": "pkg:pypi/jinja2@3.1.6",
+      "repo": "github.com/pallets/jinja",
+      "score": 5.9,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/kombu@5.2.4",
+      "repo": null,
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/librt@0.13.0",
+      "repo": "github.com/mypyc/librt",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/markupsafe@2.1.2",
+      "repo": "github.com/pallets/markupsafe",
+      "score": 7.3,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/markupsafe@3.0.3",
+      "repo": "github.com/pallets/markupsafe",
+      "score": 7.3,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/mypy-extensions@1.1.0",
+      "repo": "github.com/python/mypy_extensions",
+      "score": 6.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/mypy@2.3.0",
+      "repo": "github.com/python/mypy",
+      "score": 6.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/nodeenv@1.10.0",
+      "repo": "github.com/ekalinin/nodeenv",
+      "score": 4.3,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/packaging@26.2",
+      "repo": "github.com/pypa/packaging",
+      "score": 8.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/pallets-sphinx-themes@2.5.0",
+      "repo": "github.com/pallets/pallets-sphinx-themes",
+      "score": 4.9,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/pathspec@1.1.1",
+      "repo": "github.com/cpburnz/python-pathspec",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/platformdirs@4.11.0",
+      "repo": "github.com/tox-dev/platformdirs",
+      "score": 8.3,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/pluggy@1.6.0",
+      "repo": "github.com/pytest-dev/pluggy",
+      "score": 7.4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/pre-commit-uv@4.3.0",
+      "repo": "github.com/tox-dev/pre-commit-uv",
+      "score": 8.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/pre-commit@4.6.1",
+      "repo": "github.com/pre-commit/pre-commit",
+      "score": 4.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/prompt-toolkit@3.0.38",
+      "repo": "github.com/prompt-toolkit/python-prompt-toolkit",
+      "score": 4.7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/pycparser@3.0",
+      "repo": "github.com/eliben/pycparser",
+      "score": 6.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/pygments@2.20.0",
+      "repo": "github.com/pygments/pygments",
+      "score": 5.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/pyproject-api@1.11.0",
+      "repo": "github.com/tox-dev/pyproject-api",
+      "score": 8.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/pyright@1.1.411",
+      "repo": "github.com/robertcraigie/pyright-python",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/pytest@9.1.1",
+      "repo": "github.com/pytest-dev/pytest",
+      "score": 7.9,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/python-discovery@1.5.0",
+      "repo": "github.com/tox-dev/python-discovery",
+      "score": 8.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/python-dotenv@1.2.2",
+      "repo": "github.com/theskumar/python-dotenv",
+      "score": 6.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/pytz@2023.3",
+      "repo": null,
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/pyyaml@6.0.3",
+      "repo": "github.com/yaml/pyyaml",
+      "score": 5.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/redis@4.5.4",
+      "repo": "github.com/redis/redis-py",
+      "score": 8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/requests@2.34.2",
+      "repo": "github.com/psf/requests",
+      "score": 7.7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/roman-numerals-py@4.1.0",
+      "repo": "github.com/aa-turner/roman-numerals",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/roman-numerals@4.1.0",
+      "repo": "github.com/aa-turner/roman-numerals",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/ruff@0.16.0",
+      "repo": "github.com/astral-sh/ruff",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/six@1.16.0",
+      "repo": "github.com/benjaminp/six",
+      "score": 3.7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/snowballstemmer@3.1.1",
+      "repo": "github.com/snowballstem/snowball",
+      "score": 4.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/sphinx-autobuild@2025.8.25",
+      "repo": "github.com/sphinx-doc/sphinx-autobuild",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/sphinx-notfound-page@1.1.0",
+      "repo": "github.com/readthedocs/sphinx-notfound-page",
+      "score": 4.3,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/sphinx-tabs@3.5.0",
+      "repo": "github.com/executablebooks/sphinx-tabs",
+      "score": 3.6,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/sphinx@8.2.3",
+      "repo": "github.com/sphinx-doc/sphinx",
+      "score": 5.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/sphinxcontrib-applehelp@2.0.0",
+      "repo": "github.com/sphinx-doc/sphinxcontrib-applehelp",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/sphinxcontrib-devhelp@2.0.0",
+      "repo": "github.com/sphinx-doc/sphinxcontrib-devhelp",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/sphinxcontrib-htmlhelp@2.1.0",
+      "repo": "github.com/sphinx-doc/sphinxcontrib-htmlhelp",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/sphinxcontrib-jsmath@1.0.1",
+      "repo": null,
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/sphinxcontrib-log-cabinet@1.0.1",
+      "repo": "github.com/davidism/sphinxcontrib-log-cabinet",
+      "score": 2.4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/sphinxcontrib-qthelp@2.0.0",
+      "repo": "github.com/sphinx-doc/sphinxcontrib-qthelp",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/sphinxcontrib-serializinghtml@2.0.0",
+      "repo": "github.com/sphinx-doc/sphinxcontrib-serializinghtml",
+      "score": 3.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/starlette@1.3.1",
+      "repo": "github.com/kludex/starlette",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/tomli-w@1.2.0",
+      "repo": "github.com/hukkin/tomli-w",
+      "score": 3.3,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/tox-uv-bare@1.36.0",
+      "repo": "github.com/tox-dev/tox-uv",
+      "score": 8.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/tox-uv@1.36.0",
+      "repo": "github.com/tox-dev/tox-uv",
+      "score": 8.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/tox@4.58.0",
+      "repo": "github.com/tox-dev/tox",
+      "score": 8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/types-contextvars@2.4.7.3",
+      "repo": "github.com/python/typeshed",
+      "score": 7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/types-dataclasses@0.6.6",
+      "repo": "github.com/python/typeshed",
+      "score": 7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/typing-extensions@4.16.0",
+      "repo": "github.com/python/typing_extensions",
+      "score": 8.7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/urllib3@2.7.0",
+      "repo": "github.com/urllib3/urllib3",
+      "score": 8.6,
+      "vulns": [
+        {
+          "id": "GHSA-8988-9cw3-xx77",
+          "fix": true
+        },
+        {
+          "id": "GHSA-gh4c-6fx4-qh6g",
+          "fix": true
+        },
+        {
+          "id": "GHSA-vxq7-64xx-v4gw",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4175",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4176",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4177",
+          "fix": true
+        }
+      ]
+    },
+    {
+      "purl": "pkg:pypi/uv@0.12.0",
+      "repo": "github.com/astral-sh/uv",
+      "score": null,
+      "vulns": [
+        {
+          "id": "GHSA-hq85-5cpj-mr62",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4321",
+          "fix": true
+        }
+      ]
+    },
+    {
+      "purl": "pkg:pypi/uvicorn@0.52.0",
+      "repo": "github.com/sponsors/encode",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/vine@5.0.0",
+      "repo": "github.com/celery/vine",
+      "score": 5.9,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/virtualenv@21.7.1",
+      "repo": "github.com/pypa/virtualenv",
+      "score": 8,
+      "vulns": [
+        {
+          "id": "GHSA-394h-qwmc-48pf",
+          "fix": true
+        },
+        {
+          "id": "GHSA-43mp-35q3-x3fq",
+          "fix": true
+        },
+        {
+          "id": "GHSA-494p-63j8-28p3",
+          "fix": true
+        },
+        {
+          "id": "GHSA-558c-9hv2-4prj",
+          "fix": true
+        },
+        {
+          "id": "GHSA-5vjq-rrrf-7h2q",
+          "fix": true
+        },
+        {
+          "id": "GHSA-6w3r-xr62-4xcp",
+          "fix": true
+        },
+        {
+          "id": "GHSA-8rjx-v5ww-45pp",
+          "fix": true
+        },
+        {
+          "id": "GHSA-94p9-xgh2-xp45",
+          "fix": true
+        },
+        {
+          "id": "GHSA-9h9j-4vrj-gf7g",
+          "fix": true
+        },
+        {
+          "id": "GHSA-c947-3pg5-gm8q",
+          "fix": true
+        },
+        {
+          "id": "GHSA-c978-59m8-c77v",
+          "fix": true
+        },
+        {
+          "id": "GHSA-cw65-gx24-rc82",
+          "fix": true
+        },
+        {
+          "id": "GHSA-cx28-75q4-x26q",
+          "fix": true
+        },
+        {
+          "id": "GHSA-fc2g-4w5p-6whm",
+          "fix": true
+        },
+        {
+          "id": "GHSA-hhxq-47xx-j5xx",
+          "fix": true
+        },
+        {
+          "id": "GHSA-p58f-9548-mpm2",
+          "fix": true
+        },
+        {
+          "id": "GHSA-qmx5-4p3x-wvqf",
+          "fix": true
+        },
+        {
+          "id": "GHSA-vxj4-q4g9-crj7",
+          "fix": true
+        },
+        {
+          "id": "GHSA-x78j-v8h9-3j2q",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4011",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4012",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4013",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4014",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4372",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4374",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4375",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4377",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4378",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4379",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4380",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4381",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4382",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4384",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4385",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4386",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4387",
+          "fix": true
+        }
+      ]
+    },
+    {
+      "purl": "pkg:pypi/watchfiles@1.2.0",
+      "repo": "github.com/samuelcolvin/watchfiles",
+      "score": 6.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/wcwidth@0.2.6",
+      "repo": "github.com/jquast/wcwidth",
+      "score": 5.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/websockets@17.0",
+      "repo": "github.com/python-websockets/websockets",
+      "score": 5.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:pypi/werkzeug@2.3.3",
+      "repo": "github.com/pallets/werkzeug",
+      "score": 6,
+      "vulns": [
+        {
+          "id": "GHSA-29vq-49wr-vm6x",
+          "fix": true
+        },
+        {
+          "id": "GHSA-2g68-c3qc-8985",
+          "fix": true
+        },
+        {
+          "id": "GHSA-87hc-h4r5-73f7",
+          "fix": true
+        },
+        {
+          "id": "GHSA-f9vj-2wh5-fj8j",
+          "fix": true
+        },
+        {
+          "id": "GHSA-g6x2-hccm-hh4m",
+          "fix": true
+        },
+        {
+          "id": "GHSA-hgf8-39gv-g3f2",
+          "fix": true
+        },
+        {
+          "id": "GHSA-hrfv-mqp8-q5rw",
+          "fix": true
+        },
+        {
+          "id": "GHSA-q34m-jh98-gwm2",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2023-221",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-2043",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-2044",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-2045",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-2046",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-2320",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-3417",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4312",
+          "fix": true
+        }
+      ]
+    },
+    {
+      "purl": "pkg:pypi/werkzeug@3.1.8",
+      "repo": "github.com/pallets/werkzeug",
+      "score": 6,
+      "vulns": [
+        {
+          "id": "GHSA-g6x2-hccm-hh4m",
+          "fix": true
+        },
+        {
+          "id": "PYSEC-2026-4312",
+          "fix": true
+        }
+      ]
+    }
+  ],
+  "gin": [
+    {
+      "purl": "pkg:golang/github.com/bytedance/gopkg@v0.1.3",
+      "repo": "github.com/bytedance/gopkg",
+      "score": 4.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/bytedance/sonic/loader@v0.5.0",
+      "repo": "github.com/bytedance/sonic",
+      "score": 6.4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/bytedance/sonic@v1.15.0",
+      "repo": "github.com/bytedance/sonic",
+      "score": 6.4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/cloudwego/base64x@v0.1.6",
+      "repo": "github.com/cloudwego/base64x",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/davecgh/go-spew@v1.1.1",
+      "repo": "github.com/davecgh/go-spew",
+      "score": 2.9,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/gabriel-vasile/mimetype@v1.4.13",
+      "repo": "github.com/gabriel-vasile/mimetype",
+      "score": 8.6,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/gin-contrib/sse@v1.1.0",
+      "repo": "github.com/gin-contrib/sse",
+      "score": 4.4,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/go-playground/assert/v2@v2.2.0",
+      "repo": "github.com/go-playground/assert",
+      "score": 2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/go-playground/locales@v0.14.1",
+      "repo": "github.com/go-playground/locales",
+      "score": 3.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/go-playground/universal-translator@v0.18.1",
+      "repo": "github.com/go-playground/universal-translator",
+      "score": 3.1,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/go-playground/validator/v10@v10.30.3",
+      "repo": "github.com/go-playground/validator",
+      "score": 5.3,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/goccy/go-json@v0.10.6",
+      "repo": "github.com/goccy/go-json",
+      "score": 6.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/goccy/go-yaml@v1.19.2",
+      "repo": "github.com/goccy/go-yaml",
+      "score": 4.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/google/go-cmp@v0.7.0",
+      "repo": "github.com/google/go-cmp",
+      "score": 8.3,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/json-iterator/go@v1.1.12",
+      "repo": "github.com/json-iterator/go",
+      "score": 3.3,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/klauspost/cpuid/v2@v2.3.0",
+      "repo": "github.com/klauspost/cpuid",
+      "score": 3.9,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/leodido/go-urn@v1.4.0",
+      "repo": "github.com/leodido/go-urn",
+      "score": 4.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/mattn/go-isatty@v0.0.20",
+      "repo": "github.com/mattn/go-isatty",
+      "score": 3.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/modern-go/concurrent@v0.0.0-20180306012644-bacd9c7ef1dd",
+      "repo": "github.com/modern-go/concurrent",
+      "score": 2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/modern-go/reflect2@v1.0.2",
+      "repo": "github.com/modern-go/reflect2",
+      "score": 2.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/pelletier/go-toml/v2@v2.2.4",
+      "repo": "github.com/pelletier/go-toml",
+      "score": 4.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/quic-go/go-ossfuzz-seeds@v0.1.0",
+      "repo": "github.com/quic-go/go-ossfuzz-seeds",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/quic-go/qpack@v0.6.0",
+      "repo": "github.com/quic-go/qpack",
+      "score": 4.7,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/quic-go/quic-go@v0.60.0",
+      "repo": "github.com/quic-go/quic-go",
+      "score": 7.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/stretchr/testify@v1.12.1",
+      "repo": "github.com/stretchr/testify",
+      "score": 5.6,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/twitchyliquid64/golang-asm@v0.15.1",
+      "repo": "github.com/twitchyliquid64/golang-asm",
+      "score": 2.8,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/github.com/ugorji/go/codec@v1.3.1",
+      "repo": "github.com/ugorji/go",
+      "score": 3.2,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/go.mongodb.org/mongo-driver/v2@v2.5.0",
+      "repo": "github.com/mongodb/mongo-go-driver",
+      "score": 7.5,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/go.uber.org/mock@v0.6.0",
+      "repo": "github.com/uber/mock",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/go.yaml.in/yaml/v3@v3.0.5",
+      "repo": "github.com/yaml/go-yaml",
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/golang.org/x/arch@v0.25.0",
+      "repo": null,
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/golang.org/x/crypto@v0.58.0",
+      "repo": null,
+      "score": null,
+      "vulns": [
+        {
+          "id": "GO-2026-5932",
+          "fix": true
+        }
+      ]
+    },
+    {
+      "purl": "pkg:golang/golang.org/x/net@v0.62.0",
+      "repo": null,
+      "score": null,
+      "vulns": [
+        {
+          "id": "GO-2026-7051",
+          "fix": true
+        },
+        {
+          "id": "GO-2026-7052",
+          "fix": true
+        }
+      ]
+    },
+    {
+      "purl": "pkg:golang/golang.org/x/sys@v0.49.0",
+      "repo": null,
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/golang.org/x/text@v0.43.0",
+      "repo": null,
+      "score": null,
+      "vulns": []
+    },
+    {
+      "purl": "pkg:golang/google.golang.org/protobuf@v1.36.11",
+      "repo": null,
+      "score": null,
+      "vulns": []
+    }
+  ]
+}
