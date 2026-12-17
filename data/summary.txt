@@ -1,0 +1,3 @@
+axios: {'deps': 216, 'unknown_score': 45, 'low_score': 80, 'vulnerable': 2, 'all_fixes_listed': 2, 'some_without_fix': 0}
+flask: {'deps': 100, 'unknown_score': 23, 'low_score': 24, 'vulnerable': 10, 'all_fixes_listed': 10, 'some_without_fix': 0}
+gin: {'deps': 36, 'unknown_score': 10, 'low_score': 17, 'vulnerable': 2, 'all_fixes_listed': 2, 'some_without_fix': 0}
